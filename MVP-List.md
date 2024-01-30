@@ -31,5 +31,6 @@
 
 ## 6. Bonus Features
 
-* Advanced search of recipes with filter ingredients.
+* Advanced search of recipes with filtering of ingredients.
 * Ability to add a video clip for recipe.
+* Change ingredients quantity and directions based on serving size input.
