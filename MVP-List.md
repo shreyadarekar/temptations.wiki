@@ -2,7 +2,7 @@
 
 * Users can sign up, log in, and log out.
 * Users can use a demo log in to try the site.
-* Users can't use certain features without logging in (add reviews, manage handbooks).
+* Users can't use certain features without logging in (add reviews, manage cookbooks).
 * Logged in/Logged out users are directed to home page which displays all recipes.
 
 ## 2. Recipe
@@ -17,12 +17,12 @@
 * Logged in users can edit and delete their own reviews.
 * All users can view reviews on recipe.
 
-## 4. Handbooks (collection of recipes)
+## 4. Cookbooks (collection of recipes)
 
-* Logged in users can post handbooks (eg: breakfast, lunch, trip, etc.).
-* Logged in users can view their own handbooks.
-* Logged in users can edit and delete their own handbooks.
-* Logged in users can add or remove recipes from their own handbooks.
+* Logged in users can post cookbooks (eg: breakfast, lunch, trip, etc.).
+* Logged in users can view their own cookbooks.
+* Logged in users can edit and delete their own cookbooks.
+* Logged in users can add or remove recipes from their own cookbooks.
 
 ## 5. Tags
 
