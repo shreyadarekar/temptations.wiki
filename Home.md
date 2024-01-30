@@ -1,1 +1,1 @@
-Welcome to the temptations wiki!
+Temptations is an app to manage tempting recipes.
