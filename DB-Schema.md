@@ -1,0 +1,1 @@
+![DB schema design](https://github.com/shreyadarekar/temptations/blob/main/docs/images/dbSchema.png)
